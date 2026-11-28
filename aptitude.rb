@@ -1,21 +1,21 @@
 class Aptitude < Formula
   desc "Test harness for validating AI agent behavior against steering guides"
   homepage "https://github.com/tatimblin/aptitude"
-  version "0.4.1"
+  version "0.4.2"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/tatimblin/aptitude/releases/download/v#{version}/aptitude-macos-arm64"
-      sha256 "8cd7ced910640b883bb118601fefee585463e3c2e1f7eb76128a730f3b8afda8"
+      sha256 "cab205c77a251b36d13622482c3d56f8b7e7402d022d3f99990834a392fdec70"
     else
       url "https://github.com/tatimblin/aptitude/releases/download/v#{version}/aptitude-macos-x86_64"
-      sha256 "8eb3fdd8b4b9f781415fcc80bd86c781d30b7a5c7896175f3c198204a33b0ff4"
+      sha256 "218478b82032344b2ce9f0952ba3f6da4c4a5fe295ab697d2b18096f12f5df38"
     end
   end
 
   on_linux do
     url "https://github.com/tatimblin/aptitude/releases/download/v#{version}/aptitude-linux-x86_64"
-    sha256 "94ed09c9c22fad09694a4a5417cf01aa4ba1309e15f98764c390f6b218feceb8"
+    sha256 "6a779ff9fc28b0f34914c99e048036bc560759b907e4c51d0b78848246e65072"
   end
 
   def install
